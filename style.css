@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Nav */
+nav {
+    background: #1e293b;
+    padding: 12px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #cbd5f5;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover underline effect */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #38bdf8;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+}
+
+/* Profile pic */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 0 15px rgba(56,189,248,0.5);
+}
+
+/* Portfolio title */
+.portfolio h1 {
+    margin-top: 60px;
+    font-size: 32px;
+}
+
+/* Portfolio container */
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+/* Portfolio links (buttons style) */
+.portfolio-container a {
+    background: #1e293b;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+/* Hover effect */
+.portfolio-container a:hover {
+    background: #2563eb;
+    border: 1px solid #38bdf8;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    padding: 12px;
+    margin-top: 40px;
+}
